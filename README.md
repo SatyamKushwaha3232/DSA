@@ -71,10 +71,10 @@ Each problem folder may include:
 | Category | Count |
 | --- | ---: |
 | Total LeetCode problems | 171 |
-| Solved tracked in stats | 160 |
+| Solved tracked in stats | 161 |
 | Easy | 42 |
 | Medium | 83 |
-| Hard | 35 |
+| Hard | 36 |
 | C++ LeetCode folders | 157 |
 | Java LeetCode folders | 20 |
 | C++ solution files | 157 |
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 2076-process-restricted-friend-requests | [C++](DSA%20with%20CPP/LeetCode/2076-process-restricted-friend-requests) |
 | 3934-smallest-unique-subarray | [C++](DSA%20with%20CPP/LeetCode/3934-smallest-unique-subarray) |
 | 2124-check-if-all-as-appears-before-all-bs | [C++](DSA%20with%20CPP/LeetCode/2124-check-if-all-as-appears-before-all-bs) |
 | 3331-find-subtree-sizes-after-changes | [C++](DSA%20with%20CPP/LeetCode/3331-find-subtree-sizes-after-changes) |
 | 3041-maximize-consecutive-elements-in-an-array-after-modification | [C++](DSA%20with%20CPP/LeetCode/3041-maximize-consecutive-elements-in-an-array-after-modification) |
-| 3420-count-non-decreasing-subarrays-after-k-operations | [C++](DSA%20with%20CPP/LeetCode/3420-count-non-decreasing-subarrays-after-k-operations) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
