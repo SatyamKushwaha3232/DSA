@@ -70,14 +70,14 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 171 |
-| Solved tracked in stats | 161 |
+| Total LeetCode problems | 172 |
+| Solved tracked in stats | 162 |
 | Easy | 42 |
-| Medium | 83 |
+| Medium | 84 |
 | Hard | 36 |
-| C++ LeetCode folders | 157 |
+| C++ LeetCode folders | 158 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 157 |
+| C++ solution files | 158 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3947-maximum-number-of-items-from-sale-ii | [C++](DSA%20with%20CPP/LeetCode/3947-maximum-number-of-items-from-sale-ii) |
 | 2076-process-restricted-friend-requests | [C++](DSA%20with%20CPP/LeetCode/2076-process-restricted-friend-requests) |
 | 3934-smallest-unique-subarray | [C++](DSA%20with%20CPP/LeetCode/3934-smallest-unique-subarray) |
 | 2124-check-if-all-as-appears-before-all-bs | [C++](DSA%20with%20CPP/LeetCode/2124-check-if-all-as-appears-before-all-bs) |
 | 3331-find-subtree-sizes-after-changes | [C++](DSA%20with%20CPP/LeetCode/3331-find-subtree-sizes-after-changes) |
-| 3041-maximize-consecutive-elements-in-an-array-after-modification | [C++](DSA%20with%20CPP/LeetCode/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
