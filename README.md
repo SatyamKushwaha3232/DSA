@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 173 |
-| Solved tracked in stats | 162 |
+| Total LeetCode problems | 174 |
+| Solved tracked in stats | 163 |
 | Easy | 42 |
-| Medium | 84 |
+| Medium | 85 |
 | Hard | 36 |
-| C++ LeetCode folders | 159 |
+| C++ LeetCode folders | 160 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 159 |
+| C++ solution files | 160 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-11-30 |
+| Last updated | 2026-12-02 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 1357-apply-discount-every-n-orders | [C++](DSA%20with%20CPP/LeetCode/1357-apply-discount-every-n-orders) |
 | 3947-maximum-number-of-items-from-sale-ii | [C++](DSA%20with%20CPP/LeetCode/3947-maximum-number-of-items-from-sale-ii) |
 | 2076-process-restricted-friend-requests | [C++](DSA%20with%20CPP/LeetCode/2076-process-restricted-friend-requests) |
 | 3934-smallest-unique-subarray | [C++](DSA%20with%20CPP/LeetCode/3934-smallest-unique-subarray) |
 | 2124-check-if-all-as-appears-before-all-bs | [C++](DSA%20with%20CPP/LeetCode/2124-check-if-all-as-appears-before-all-bs) |
-| 3331-find-subtree-sizes-after-changes | [C++](DSA%20with%20CPP/LeetCode/3331-find-subtree-sizes-after-changes) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
