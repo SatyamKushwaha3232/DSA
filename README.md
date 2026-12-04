@@ -71,8 +71,8 @@ Each problem folder may include:
 | Category | Count |
 | --- | ---: |
 | Total LeetCode problems | 176 |
-| Solved tracked in stats | 164 |
-| Easy | 42 |
+| Solved tracked in stats | 165 |
+| Easy | 43 |
 | Medium | 86 |
 | Hard | 36 |
 | C++ LeetCode folders | 162 |
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3884-first-matching-character-from-both-ends | [C++](DSA%20with%20CPP/LeetCode/3884-first-matching-character-from-both-ends) |
+| 1203-sort-items-by-groups-respecting-dependencies | [C++](DSA%20with%20CPP/LeetCode/1203-sort-items-by-groups-respecting-dependencies) |
 | 1202-smallest-string-with-swaps | [C++](DSA%20with%20CPP/LeetCode/1202-smallest-string-with-swaps) |
 | 1357-apply-discount-every-n-orders | [C++](DSA%20with%20CPP/LeetCode/1357-apply-discount-every-n-orders) |
 | 3947-maximum-number-of-items-from-sale-ii | [C++](DSA%20with%20CPP/LeetCode/3947-maximum-number-of-items-from-sale-ii) |
-| 2076-process-restricted-friend-requests | [C++](DSA%20with%20CPP/LeetCode/2076-process-restricted-friend-requests) |
-| 3934-smallest-unique-subarray | [C++](DSA%20with%20CPP/LeetCode/3934-smallest-unique-subarray) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
