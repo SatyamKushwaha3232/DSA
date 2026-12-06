@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 177 |
-| Solved tracked in stats | 165 |
+| Total LeetCode problems | 178 |
+| Solved tracked in stats | 166 |
 | Easy | 43 |
-| Medium | 86 |
+| Medium | 87 |
 | Hard | 36 |
-| C++ LeetCode folders | 163 |
+| C++ LeetCode folders | 164 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 163 |
+| C++ solution files | 164 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-05 |
+| Last updated | 2026-12-06 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3561-resulting-string-after-adjacent-removals | [C++](DSA%20with%20CPP/LeetCode/3561-resulting-string-after-adjacent-removals) |
 | 3884-first-matching-character-from-both-ends | [C++](DSA%20with%20CPP/LeetCode/3884-first-matching-character-from-both-ends) |
 | 1203-sort-items-by-groups-respecting-dependencies | [C++](DSA%20with%20CPP/LeetCode/1203-sort-items-by-groups-respecting-dependencies) |
 | 1202-smallest-string-with-swaps | [C++](DSA%20with%20CPP/LeetCode/1202-smallest-string-with-swaps) |
 | 1357-apply-discount-every-n-orders | [C++](DSA%20with%20CPP/LeetCode/1357-apply-discount-every-n-orders) |
-| 3947-maximum-number-of-items-from-sale-ii | [C++](DSA%20with%20CPP/LeetCode/3947-maximum-number-of-items-from-sale-ii) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
