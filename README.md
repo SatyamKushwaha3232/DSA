@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 179 |
-| Solved tracked in stats | 168 |
+| Total LeetCode problems | 180 |
+| Solved tracked in stats | 169 |
 | Easy | 43 |
 | Medium | 88 |
-| Hard | 37 |
-| C++ LeetCode folders | 165 |
+| Hard | 38 |
+| C++ LeetCode folders | 166 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 165 |
+| C++ solution files | 166 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-09 |
+| Last updated | 2026-12-10 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 2301-match-substring-after-replacement | [C++](DSA%20with%20CPP/LeetCode/2301-match-substring-after-replacement) |
 | 2256-minimum-average-difference | [C++](DSA%20with%20CPP/LeetCode/2256-minimum-average-difference) |
 | 2097-valid-arrangement-of-pairs | [C++](DSA%20with%20CPP/LeetCode/2097-valid-arrangement-of-pairs) |
 | 3561-resulting-string-after-adjacent-removals | [C++](DSA%20with%20CPP/LeetCode/3561-resulting-string-after-adjacent-removals) |
 | 3884-first-matching-character-from-both-ends | [C++](DSA%20with%20CPP/LeetCode/3884-first-matching-character-from-both-ends) |
-| 1203-sort-items-by-groups-respecting-dependencies | [C++](DSA%20with%20CPP/LeetCode/1203-sort-items-by-groups-respecting-dependencies) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
