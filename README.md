@@ -71,8 +71,8 @@ Each problem folder may include:
 | Category | Count |
 | --- | ---: |
 | Total LeetCode problems | 184 |
-| Solved tracked in stats | 172 |
-| Easy | 43 |
+| Solved tracked in stats | 173 |
+| Easy | 44 |
 | Medium | 91 |
 | Hard | 38 |
 | C++ LeetCode folders | 170 |
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 1844-replace-all-digits-with-characters | [C++](DSA%20with%20CPP/LeetCode/1844-replace-all-digits-with-characters) |
 | 3732-maximum-product-of-three-elements-after-one-replacement | [C++](DSA%20with%20CPP/LeetCode/3732-maximum-product-of-three-elements-after-one-replacement) |
 | 3983-subsequence-after-one-replacement | [C++](DSA%20with%20CPP/LeetCode/3983-subsequence-after-one-replacement) |
 | 2295-replace-elements-in-an-array | [C++](DSA%20with%20CPP/LeetCode/2295-replace-elements-in-an-array) |
 | 2301-match-substring-after-replacement | [C++](DSA%20with%20CPP/LeetCode/2301-match-substring-after-replacement) |
-| 2256-minimum-average-difference | [C++](DSA%20with%20CPP/LeetCode/2256-minimum-average-difference) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
