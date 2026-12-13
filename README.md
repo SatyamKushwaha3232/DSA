@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 183 |
-| Solved tracked in stats | 171 |
+| Total LeetCode problems | 184 |
+| Solved tracked in stats | 172 |
 | Easy | 43 |
-| Medium | 90 |
+| Medium | 91 |
 | Hard | 38 |
-| C++ LeetCode folders | 169 |
+| C++ LeetCode folders | 170 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 169 |
+| C++ solution files | 170 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-12 |
+| Last updated | 2026-12-13 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3732-maximum-product-of-three-elements-after-one-replacement | [C++](DSA%20with%20CPP/LeetCode/3732-maximum-product-of-three-elements-after-one-replacement) |
 | 3983-subsequence-after-one-replacement | [C++](DSA%20with%20CPP/LeetCode/3983-subsequence-after-one-replacement) |
 | 2295-replace-elements-in-an-array | [C++](DSA%20with%20CPP/LeetCode/2295-replace-elements-in-an-array) |
 | 2301-match-substring-after-replacement | [C++](DSA%20with%20CPP/LeetCode/2301-match-substring-after-replacement) |
 | 2256-minimum-average-difference | [C++](DSA%20with%20CPP/LeetCode/2256-minimum-average-difference) |
-| 2097-valid-arrangement-of-pairs | [C++](DSA%20with%20CPP/LeetCode/2097-valid-arrangement-of-pairs) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
