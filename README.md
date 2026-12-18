@@ -70,14 +70,14 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 186 |
-| Solved tracked in stats | 175 |
+| Total LeetCode problems | 187 |
+| Solved tracked in stats | 176 |
 | Easy | 44 |
 | Medium | 93 |
-| Hard | 38 |
-| C++ LeetCode folders | 172 |
+| Hard | 39 |
+| C++ LeetCode folders | 173 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 172 |
+| C++ solution files | 173 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3500-minimum-cost-to-divide-array-into-subarrays | [C++](DSA%20with%20CPP/LeetCode/3500-minimum-cost-to-divide-array-into-subarrays) |
 | 3872-longest-arithmetic-sequence-after-changing-at-most-one-element | [C++](DSA%20with%20CPP/LeetCode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | 1992-find-all-groups-of-farmland | [C++](DSA%20with%20CPP/LeetCode/1992-find-all-groups-of-farmland) |
 | 1844-replace-all-digits-with-characters | [C++](DSA%20with%20CPP/LeetCode/1844-replace-all-digits-with-characters) |
 | 3732-maximum-product-of-three-elements-after-one-replacement | [C++](DSA%20with%20CPP/LeetCode/3732-maximum-product-of-three-elements-after-one-replacement) |
-| 3983-subsequence-after-one-replacement | [C++](DSA%20with%20CPP/LeetCode/3983-subsequence-after-one-replacement) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
