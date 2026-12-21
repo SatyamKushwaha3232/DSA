@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 188 |
-| Solved tracked in stats | 177 |
+| Total LeetCode problems | 190 |
+| Solved tracked in stats | 178 |
 | Easy | 45 |
-| Medium | 93 |
+| Medium | 94 |
 | Hard | 39 |
-| C++ LeetCode folders | 174 |
+| C++ LeetCode folders | 176 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 174 |
+| C++ solution files | 176 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-20 |
+| Last updated | 2026-12-21 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 2104-sum-of-subarray-ranges | [C++](DSA%20with%20CPP/LeetCode/2104-sum-of-subarray-ranges) |
 | 1961-check-if-string-is-a-prefix-of-array | [C++](DSA%20with%20CPP/LeetCode/1961-check-if-string-is-a-prefix-of-array) |
 | 3500-minimum-cost-to-divide-array-into-subarrays | [C++](DSA%20with%20CPP/LeetCode/3500-minimum-cost-to-divide-array-into-subarrays) |
 | 3872-longest-arithmetic-sequence-after-changing-at-most-one-element | [C++](DSA%20with%20CPP/LeetCode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | 1992-find-all-groups-of-farmland | [C++](DSA%20with%20CPP/LeetCode/1992-find-all-groups-of-farmland) |
-| 1844-replace-all-digits-with-characters | [C++](DSA%20with%20CPP/LeetCode/1844-replace-all-digits-with-characters) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
