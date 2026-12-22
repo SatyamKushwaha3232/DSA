@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 190 |
-| Solved tracked in stats | 178 |
+| Total LeetCode problems | 191 |
+| Solved tracked in stats | 179 |
 | Easy | 45 |
 | Medium | 94 |
-| Hard | 39 |
-| C++ LeetCode folders | 176 |
+| Hard | 40 |
+| C++ LeetCode folders | 177 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 176 |
+| C++ solution files | 177 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-21 |
+| Last updated | 2026-12-22 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 2060-check-if-an-original-string-exists-given-two-encoded-strings | [C++](DSA%20with%20CPP/LeetCode/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | 2104-sum-of-subarray-ranges | [C++](DSA%20with%20CPP/LeetCode/2104-sum-of-subarray-ranges) |
 | 1961-check-if-string-is-a-prefix-of-array | [C++](DSA%20with%20CPP/LeetCode/1961-check-if-string-is-a-prefix-of-array) |
 | 3500-minimum-cost-to-divide-array-into-subarrays | [C++](DSA%20with%20CPP/LeetCode/3500-minimum-cost-to-divide-array-into-subarrays) |
 | 3872-longest-arithmetic-sequence-after-changing-at-most-one-element | [C++](DSA%20with%20CPP/LeetCode/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
-| 1992-find-all-groups-of-farmland | [C++](DSA%20with%20CPP/LeetCode/1992-find-all-groups-of-farmland) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
