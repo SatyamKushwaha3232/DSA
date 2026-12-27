@@ -71,8 +71,8 @@ Each problem folder may include:
 | Category | Count |
 | --- | ---: |
 | Total LeetCode problems | 193 |
-| Solved tracked in stats | 181 |
-| Easy | 46 |
+| Solved tracked in stats | 182 |
+| Easy | 47 |
 | Medium | 94 |
 | Hard | 41 |
 | C++ LeetCode folders | 179 |
@@ -81,7 +81,7 @@ Each problem folder may include:
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-26 |
+| Last updated | 2026-12-27 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3842-toggle-light-bulbs | [C++](DSA%20with%20CPP/LeetCode/3842-toggle-light-bulbs) |
 | 2262-total-appeal-of-a-string | [C++](DSA%20with%20CPP/LeetCode/2262-total-appeal-of-a-string) |
 | 3545-minimum-deletions-for-at-most-k-distinct-characters | [C++](DSA%20with%20CPP/LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | 2060-check-if-an-original-string-exists-given-two-encoded-strings | [C++](DSA%20with%20CPP/LeetCode/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | 2104-sum-of-subarray-ranges | [C++](DSA%20with%20CPP/LeetCode/2104-sum-of-subarray-ranges) |
-| 1961-check-if-string-is-a-prefix-of-array | [C++](DSA%20with%20CPP/LeetCode/1961-check-if-string-is-a-prefix-of-array) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
