@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 194 |
-| Solved tracked in stats | 182 |
+| Total LeetCode problems | 195 |
+| Solved tracked in stats | 183 |
 | Easy | 47 |
-| Medium | 94 |
+| Medium | 95 |
 | Hard | 41 |
-| C++ LeetCode folders | 180 |
+| C++ LeetCode folders | 181 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 180 |
+| C++ solution files | 181 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-28 |
+| Last updated | 2026-12-29 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3964-minimum-lights-to-illuminate-a-road | [C++](DSA%20with%20CPP/LeetCode/3964-minimum-lights-to-illuminate-a-road) |
+| 3894-traffic-signal-color | [C++](DSA%20with%20CPP/LeetCode/3894-traffic-signal-color) |
 | 3842-toggle-light-bulbs | [C++](DSA%20with%20CPP/LeetCode/3842-toggle-light-bulbs) |
 | 2262-total-appeal-of-a-string | [C++](DSA%20with%20CPP/LeetCode/2262-total-appeal-of-a-string) |
 | 3545-minimum-deletions-for-at-most-k-distinct-characters | [C++](DSA%20with%20CPP/LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters) |
-| 2060-check-if-an-original-string-exists-given-two-encoded-strings | [C++](DSA%20with%20CPP/LeetCode/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
-| 2104-sum-of-subarray-ranges | [C++](DSA%20with%20CPP/LeetCode/2104-sum-of-subarray-ranges) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
