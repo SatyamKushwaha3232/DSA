@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 195 |
+| Total LeetCode problems | 196 |
 | Solved tracked in stats | 183 |
 | Easy | 47 |
 | Medium | 95 |
 | Hard | 41 |
-| C++ LeetCode folders | 181 |
+| C++ LeetCode folders | 182 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 181 |
+| C++ solution files | 182 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-29 |
+| Last updated | 2026-12-30 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
