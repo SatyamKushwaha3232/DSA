@@ -70,18 +70,18 @@ Each problem folder may include:
 <!-- AUTO-STATS:START -->
 | Category | Count |
 | --- | ---: |
-| Total LeetCode problems | 196 |
-| Solved tracked in stats | 183 |
-| Easy | 47 |
+| Total LeetCode problems | 197 |
+| Solved tracked in stats | 185 |
+| Easy | 48 |
 | Medium | 95 |
-| Hard | 41 |
-| C++ LeetCode folders | 182 |
+| Hard | 42 |
+| C++ LeetCode folders | 183 |
 | Java LeetCode folders | 20 |
-| C++ solution files | 182 |
+| C++ solution files | 183 |
 | Java solution files | 20 |
 | Sorting implementations | 2 |
 | Pattern practice files | 1 |
-| Last updated | 2026-12-30 |
+| Last updated | 2026-12-31 |
 <!-- AUTO-STATS:END -->
 
 ## Latest LeetCode Additions
@@ -89,11 +89,11 @@ Each problem folder may include:
 <!-- LATEST-PROBLEMS:START -->
 | Problem | Solution |
 | --- | --- |
+| 3530-maximum-profit-from-valid-topological-order-in-dag | [C++](DSA%20with%20CPP/LeetCode/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| 2053-kth-distinct-string-in-an-array | [C++](DSA%20with%20CPP/LeetCode/2053-kth-distinct-string-in-an-array) |
 | 3964-minimum-lights-to-illuminate-a-road | [C++](DSA%20with%20CPP/LeetCode/3964-minimum-lights-to-illuminate-a-road) |
 | 3894-traffic-signal-color | [C++](DSA%20with%20CPP/LeetCode/3894-traffic-signal-color) |
 | 3842-toggle-light-bulbs | [C++](DSA%20with%20CPP/LeetCode/3842-toggle-light-bulbs) |
-| 2262-total-appeal-of-a-string | [C++](DSA%20with%20CPP/LeetCode/2262-total-appeal-of-a-string) |
-| 3545-minimum-deletions-for-at-most-k-distinct-characters | [C++](DSA%20with%20CPP/LeetCode/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!-- LATEST-PROBLEMS:END -->
 
 ## Learning Roadmap
